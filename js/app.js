@@ -646,13 +646,12 @@ function renderSettingsView() {
         <h3>Offline &amp; storage</h3>
         <p style="color:var(--muted);font-size:12.5px">
           All data is stored in this browser's IndexedDB — nothing is sent to a server.
-          The app shell is cached for offline use once you've loaded it while online.
           Use Export regularly to keep a backup outside the browser.
         </p>
       </div>
       <div class="panel">
         <h3>About</h3>
-        <p style="color:var(--muted);font-size:12.5px">UATer — offline-first User Acceptance Testing tracker.<br>Version 1.0.0</p>
+        <p style="color:var(--muted);font-size:12.5px">UATer — User Acceptance Testing tracker.<br>Version 1.0.0</p>
       </div>
     </div>
   `;
