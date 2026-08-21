@@ -512,7 +512,6 @@ function renderIOView() {
         <ul class="checklist">
           <li>${icon("check")} Color-coded Pass / Fail / Blocked status</li>
           <li>${icon("check")} Sign-off summary with pass rate</li>
-          <li>${icon("check")} Works fully offline once the app has loaded</li>
         </ul>
         <button class="btn btn-primary" id="btn-export">${icon("download")} Export "${escapeHtml(activeProject() ? activeProject().name : "project")}" (.xlsx)</button>
         <button class="btn" id="btn-template" style="margin-left:8px">Download blank template</button>
