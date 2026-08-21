@@ -643,7 +643,7 @@ function renderSettingsView() {
         </div>
       </div>
       <div class="panel">
-        <h3>Offline &amp; storage</h3>
+        <h3>Storage</h3>
         <p style="color:var(--muted);font-size:12.5px">
           All data is stored in this browser's IndexedDB — nothing is sent to a server.
           Use Export regularly to keep a backup outside the browser.
